@@ -1,0 +1,68 @@
+.area {
+  --radius: min(30vmin, 340px);
+  --tile: clamp(52px, 11vmin, 120px);
+
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  /* On phones: swipe sideways to turn the globe, up and down to scroll. */
+  touch-action: pan-y;
+}
+
+.area:active {
+  cursor: grabbing;
+}
+
+.scene {
+  perspective: calc(var(--radius) * 3.6);
+}
+
+.globe {
+  width: 0;
+  height: 0;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.tile {
+  position: absolute;
+  display: block;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+}
+
+.tile img {
+  display: block;
+  width: auto;
+  height: var(--tile);
+  max-width: none;
+  pointer-events: none;
+}
+
+.star {
+  width: calc(var(--tile) * 0.6);
+  height: calc(var(--tile) * 0.6);
+}
+
+.caption {
+  position: absolute;
+  bottom: 16px;
+  min-height: 1.2em;
+  font-size: 0.8rem;
+  font-style: italic;
+  pointer-events: none;
+}
+
+@media (max-width: 800px) {
+  .area {
+    --radius: 34vmin;
+    --tile: 15vmin;
+
+    height: min(110vw, 62dvh);
+  }
+}

@@ -1,0 +1,7 @@
+out
+.next
+originals
+public
+package-lock.json
+src/content/media.json
+src/content/elbturm/*.json

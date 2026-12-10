@@ -1,0 +1,64 @@
+/* Homepage: list on the left, globe filling the rest. On phones, globe first. */
+
+.stage {
+  display: grid;
+  grid-template-columns: minmax(auto, 440px) 1fr;
+  height: 100dvh;
+  padding: var(--bar-height) 0;
+}
+
+.list {
+  align-self: start;
+  max-height: 100%;
+  padding: 50px 10px 20px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  list-style: none;
+}
+
+.list li {
+  margin-bottom: 26px;
+}
+
+.list a {
+  font-style: italic;
+  text-decoration: underline;
+}
+
+.list a:hover,
+.highlighted a {
+  background: white;
+  color: black;
+}
+
+.list p {
+  margin: 5px 0 0 15px;
+  font-size: 0.8rem;
+  line-height: 1.2;
+}
+
+.list span {
+  display: block;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 800px) {
+  .stage {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .list {
+    order: 2;
+    max-height: none;
+    padding-top: 10px;
+  }
+}

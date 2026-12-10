@@ -1,0 +1,144 @@
+{
+  "bench-aalto": {
+    "aalto1": {
+      "width": 882,
+      "height": 882
+    },
+    "aalto2": {
+      "width": 540,
+      "height": 540
+    },
+    "aalto3": {
+      "width": 540,
+      "height": 540
+    },
+    "aalto4": {
+      "width": 540,
+      "height": 540
+    },
+    "aalto5": {
+      "width": 540,
+      "height": 540
+    },
+    "aalto6": {
+      "width": 540,
+      "height": 540
+    }
+  },
+  "digital-mannerism": {
+    "coco_vase": {
+      "width": 1200,
+      "height": 1800
+    },
+    "dm_a": {
+      "width": 1600,
+      "height": 1595
+    },
+    "dm_b": {
+      "width": 1600,
+      "height": 1600
+    },
+    "dm_c": {
+      "width": 1600,
+      "height": 1600
+    },
+    "dm_d": {
+      "width": 1600,
+      "height": 1595
+    },
+    "dm_e": {
+      "width": 1600,
+      "height": 1600
+    },
+    "dm_f": {
+      "width": 1600,
+      "height": 1600
+    },
+    "dm_g": {
+      "width": 1600,
+      "height": 1600
+    },
+    "dm_h": {
+      "width": 1600,
+      "height": 1600
+    },
+    "dm_i": {
+      "width": 1600,
+      "height": 1600
+    },
+    "dm_j": {
+      "width": 1600,
+      "height": 1600
+    },
+    "dm_k": {
+      "width": 1600,
+      "height": 1600
+    }
+  },
+  "elbturm": {
+    "tower": {
+      "width": 1333,
+      "height": 2000
+    }
+  },
+  "flower-shelf": {
+    "shelf1": {
+      "width": 1600,
+      "height": 2400
+    },
+    "shelf2": {
+      "width": 1600,
+      "height": 2400
+    },
+    "shelf3": {
+      "width": 1600,
+      "height": 2400
+    },
+    "shelf4": {
+      "width": 1600,
+      "height": 2400
+    },
+    "shelf5": {
+      "width": 1600,
+      "height": 2400
+    }
+  },
+  "gordian-tale": {
+    "cover": {
+      "width": 1263,
+      "height": 1988
+    },
+    "cover-spread": {
+      "width": 1600,
+      "height": 1131
+    }
+  },
+  "trans-video": {
+    "poster": {
+      "width": 848,
+      "height": 480
+    },
+    "vase": {
+      "width": 348,
+      "height": 428
+    }
+  },
+  "white-elephants-trans": {
+    "we1": {
+      "width": 1600,
+      "height": 1280
+    },
+    "we2": {
+      "width": 1600,
+      "height": 1280
+    },
+    "we3": {
+      "width": 1600,
+      "height": 1280
+    },
+    "we4": {
+      "width": 1600,
+      "height": 1280
+    }
+  }
+}

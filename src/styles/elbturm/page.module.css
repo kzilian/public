@@ -1,0 +1,49 @@
+.page {
+  width: 90%;
+  margin: 0 auto;
+  padding: 70px 0 calc(var(--ticker-height) + 2rem);
+}
+
+.page p {
+  font-size: 50px;
+}
+
+.page h2 {
+  margin: 1.5rem 0;
+  font-size: 6rem;
+}
+
+.figure {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: 2rem 0;
+}
+
+.highlight {
+  background: white;
+  color: black;
+  cursor: pointer;
+}
+
+.highlight:hover {
+  font-style: italic;
+}
+
+@media (max-width: 720px) {
+  .page {
+    width: auto;
+    padding-inline: 16px;
+  }
+
+  .page p {
+    font-size: 30px;
+  }
+
+  .page h2 {
+    font-size: 4rem;
+    overflow-wrap: break-word;
+  }
+}

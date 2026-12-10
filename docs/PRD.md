@@ -204,7 +204,7 @@ The old commit history stays. The Elbturm history remains in the ETH GitLab; onl
 
 1. **A colour for each subpage?** Open, to be decided later. For now all portfolio pages are black with white text.
 2. **Show more of the books?** There are 31 further Gordian Tale scans and 73 Digital Mannerism page images that the site doesn't use. For now, today's selection stays.
-3. **About:** a full bio and the contact details to show. For now, the page has one line from the Elbturm contact text and the Instagram link.
+3. **About:** whether to add a longer bio or contact details. For now, the page has one line and the Instagram link.
 4. **White Elephants:** a text. The placeholder is removed.
 
 Settled: the repo keeps the name `public`. White Elephants appeared in trans 46, the Spolia issue. The credit "wróbe" is corrected to "wróbel".

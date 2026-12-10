@@ -30,7 +30,7 @@ npm run dev        # http://localhost:3000, updates while you edit
 
 The globe, the list and the project page are generated from that entry.
 
-Images can have a `caption` and `credits`. Add `columns: 3` to show them in a grid, and `sections` for longer texts below them. See `sloppy-studio` for an example.
+Images can have a `caption` and `credits`. Add `columns: 3` to show them in a grid, `half: true` for an image that takes half a row, and `sections` for longer texts below them. See `sloppy-studio` for an example.
 
 For a video, put an MP4 directly into `public/media/<project>/`, put a still image for `poster` in `originals/<project>/`, and use `layout: "video"`. This command turns a GIF into a small MP4:
 

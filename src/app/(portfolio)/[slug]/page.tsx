@@ -74,14 +74,18 @@ export default async function ProjectPage(props: Props) {
         <ProjectImages slug={slug} images={project.images} columns={project.columns} />
       )}
 
-      {sections?.map(({ title, paragraphs }) => (
-        <section key={title} className={styles.text}>
-          <h2>{title}</h2>
-          {paragraphs.map((paragraph) => (
-            <p key={paragraph}>{paragraph}</p>
+      {sections && (
+        <div className={styles.sections}>
+          {sections.map(({ title, paragraphs }) => (
+            <section key={title}>
+              <h2>{title}</h2>
+              {paragraphs.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </section>
           ))}
-        </section>
-      ))}
+        </div>
+      )}
     </main>
   );
 }

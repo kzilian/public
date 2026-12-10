@@ -34,13 +34,6 @@
   text-decoration: underline;
 }
 
-.text h2 {
-  margin: 30px 0 10px;
-  font-size: 1.2em;
-  font-style: italic;
-  font-weight: normal;
-}
-
 .column,
 .grid {
   width: 90%;
@@ -55,7 +48,8 @@
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  /* Six narrow columns: an image spans two of them, a half-width image three */
+  grid-template-columns: repeat(6, 1fr);
   align-items: start;
   gap: 40px 20px;
 }
@@ -63,6 +57,14 @@
 .column figure,
 .grid figure {
   margin: 0;
+}
+
+.grid figure {
+  grid-column: span 2;
+}
+
+.grid .half {
+  grid-column: span 3;
 }
 
 .column img,
@@ -85,9 +87,44 @@
   font-style: italic;
 }
 
+/* Longer texts in two columns, as wide as the images above */
+.sections {
+  width: 90%;
+  margin: 60px auto 30px;
+  columns: 2;
+  column-gap: 40px;
+  line-height: 1.6;
+}
+
+.sections h2 {
+  margin: 0 0 10px;
+  font-size: 1.2em;
+  font-style: italic;
+  font-weight: normal;
+  break-after: avoid;
+}
+
+.sections p {
+  margin-bottom: 1em;
+  orphans: 3;
+  widows: 3;
+}
+
+.sections section {
+  padding-bottom: 14px;
+}
+
+@media (max-width: 800px) {
+  .sections {
+    columns: 1;
+  }
+}
+
 @media (max-width: 600px) {
   .grid {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
   }
 }
 

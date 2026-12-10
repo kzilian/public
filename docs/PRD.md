@@ -87,7 +87,7 @@ Project addresses keep their current names, so existing links such as `/bench-aa
 
 ### 5.3 Project pages
 
-- Title, subtitle, text, then media in a single column. A project can instead show its images in a grid of three columns with captions and credits, followed by longer texts. Trans Projections stays fullscreen, now with its navigation visible.
+- Title, subtitle, text, then media in a single column. A project can instead show its images in a grid of three columns with captions and credits, followed by longer texts in two columns. On phones, everything is in one column. Trans Projections stays fullscreen, now with its navigation visible.
 - All pages use one template. Each has its own page title, description and preview image for sharing.
 - The browser's back button returns to the globe without the forced reload used today.
 

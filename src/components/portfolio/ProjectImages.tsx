@@ -10,14 +10,14 @@ export default function ProjectImages({ slug, images, columns }: Props) {
 
   return (
     <div className={columns ? styles.grid : styles.column}>
-      {images.map(({ name, alt, caption, credits }, index) => {
+      {images.map(({ name, alt, half, caption, credits }, index) => {
         const { large, srcSet, width, height } = getImage(slug, name);
         return (
-          <figure key={index}>
+          <figure key={index} className={half ? styles.half : undefined}>
             <img
               src={large}
               srcSet={srcSet}
-              sizes={columns ? "(max-width: 600px) 90vw, 30vw" : "90vw"}
+              sizes={columns ? `(max-width: 600px) 90vw, ${half ? 45 : 30}vw` : "90vw"}
               width={width}
               height={height}
               alt={alt}

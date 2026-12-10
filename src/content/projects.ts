@@ -17,6 +17,8 @@ export type ProjectImage = {
   name: string;
   /** Describes the image for people who cannot see it */
   alt: string;
+  /** In a grid: takes half of the row instead of a third */
+  half?: boolean;
   caption?: string;
   credits?: string;
 };
@@ -27,7 +29,7 @@ export type ProjectPage = ProjectBase & {
   title: string;
   subtitle: string[];
   text?: string[];
-  /** Longer texts with headings, shown below the images */
+  /** Longer texts with headings, shown below the images in two columns */
   sections?: { title: string; paragraphs: string[] }[];
   /** A file in public/media/<slug> to open from the page */
   download?: { label: string; file: string };
@@ -62,12 +64,14 @@ export const projects: Project[] = [
     images: [
       {
         name: "poster",
+        half: true,
         alt: "Poster with a blue cloth flowing down a marble staircase, next to a framed painting",
         caption: "Sloppy Studio Poster.",
         credits: "Kaspar Zilian, Agostino Nickl",
       },
       {
         name: "plan-and-section",
+        half: true,
         alt: "Line drawing of the building, with the suite highlighted in blue",
         caption:
           "Via Brera 19: Schematic Plan and Section. Highlighted is the Mockup Suite in the Exhibition.",

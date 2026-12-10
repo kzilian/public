@@ -1,6 +1,6 @@
 # PRD: kaspar zilian portfolio, rebuild
 
-Status: built · 10 December 2026 · On the branch `rebuild`. Publishing comes later and replaces the live site.
+Status: live since 10 December 2026. The previous website is saved as the tag `v1`.
 
 ## 1. Summary
 

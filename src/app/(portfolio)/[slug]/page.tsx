@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import ProjectImages from "@/components/portfolio/ProjectImages";
 import ProjectVideo from "@/components/portfolio/ProjectVideo";
 import { projectPages } from "@/content/projects";
 import { getImage } from "@/lib/images";
@@ -37,7 +38,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function ProjectPage(props: Props) {
   const project = await findProject(props);
-  const { slug, title, subtitle, text, download } = project;
+  const { slug, title, subtitle, text, download, sections } = project;
 
   return (
     <main className={styles.page}>
@@ -70,25 +71,17 @@ export default async function ProjectPage(props: Props) {
           description={project.video.description}
         />
       ) : (
-        <div className={styles.media}>
-          {project.images.map(({ name, alt }, index) => {
-            const { large, srcSet, width, height } = getImage(slug, name);
-            return (
-              <img
-                key={index}
-                src={large}
-                srcSet={srcSet}
-                sizes="90vw"
-                width={width}
-                height={height}
-                alt={alt}
-                loading={index === 0 ? "eager" : "lazy"}
-                fetchPriority={index === 0 ? "high" : "auto"}
-              />
-            );
-          })}
-        </div>
+        <ProjectImages slug={slug} images={project.images} columns={project.columns} />
       )}
+
+      {sections?.map(({ title, paragraphs }) => (
+        <section key={title} className={styles.text}>
+          <h2>{title}</h2>
+          {paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </section>
+      ))}
     </main>
   );
 }

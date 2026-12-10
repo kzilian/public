@@ -10,9 +10,13 @@ const MIN_TILES_PER_RING = 5;
  */
 export function globePlaces(projectCount: number): Place[] {
   const perRing = Math.max(MIN_TILES_PER_RING, Math.ceil((projectCount * 2) / RING_TILTS.length));
-  return RING_TILTS.flatMap((tilt) =>
-    Array.from({ length: perRing }, (_, i) => ({ turn: (i * 360) / perRing, tilt })),
-  );
+  const step = 360 / perRing;
+  return RING_TILTS.flatMap((tilt, ring) => {
+    // Projects take every second place. With an even number per ring they would
+    // line up above each other, so the middle ring is turned by one place.
+    const offset = perRing % 2 === 0 && ring === 1 ? step : 0;
+    return Array.from({ length: perRing }, (_, i) => ({ turn: i * step + offset, tilt }));
+  });
 }
 
 /** The shortest way from one angle to another, between -180 and 180 degrees. */

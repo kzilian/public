@@ -7,7 +7,7 @@ Status: live since 10 December 2026. The previous website is saved as the tag `v
 Rebuild the portfolio as one clean codebase that deploys to GitHub Pages from `kzilian/public`.
 
 - The portfolio keeps its black, plain-Arial look and the globe of projects. The globe becomes the centrepiece: it turns by itself and works on phones.
-- Elbturm, the diploma project, moves in as a subpage at `/elbturm`. It keeps its own typography, popups and news ticker, but opens directly on the page, without the video title screen. Its background is now black instead of red.
+- Elbturm, the diploma project, moves in as a subpage at `/elbturm`. It keeps its own typography, popups, news ticker and video title screen. Its background is now black instead of red.
 - Both share one structure, modelled on the Elbturm code: content in data files, small components, separate styles.
 
 ## 2. Where things stand
@@ -42,25 +42,26 @@ To fix while moving it:
 1. Adding a project means adding one content entry and one image folder, with no layout code.
 2. Every link, image and video works.
 3. The site is fast on a phone.
-4. Elbturm looks and behaves as it does now, minus the title screen and the red background, without its styles affecting the portfolio or the reverse.
+4. Elbturm looks and behaves as it does now, minus the red background, without its styles affecting the portfolio or the reverse.
 5. A push to `main` publishes the site.
 
-**Not included:** a CMS, a contact form, analytics, a German version, a redesign of Elbturm, or a video title screen (see 5.5).
+**Not included:** a CMS, a contact form, analytics, a German version, a redesign of Elbturm, or a video title screen for the whole website (see 5.5).
 
 ## 4. Pages
 
-| Address                  | Content                    |
-| ------------------------ | -------------------------- |
-| `/`                      | Globe and project list     |
-| `/about`                 | Short bio and contact      |
-| `/white-elephants-trans` | White Elephants            |
-| `/flower-shelf`          | Shelf for a Tall Flower    |
-| `/digital-mannerism`     | Digital Mannerism          |
-| `/trans-video`           | Trans Projections          |
-| `/bench-aalto`           | Bench for Aalto            |
-| `/gordian-tale`          | Gordian Tale               |
-| `/elbturm`               | Elbturm, in its own design |
-| 404                      | Simple page linking home   |
+| Address                  | Content                                |
+| ------------------------ | -------------------------------------- |
+| `/`                      | Globe and project list                 |
+| `/about`                 | Short bio and contact                  |
+| `/sloppy-studio`         | Sloppy Studio, added after the rebuild |
+| `/white-elephants-trans` | White Elephants                        |
+| `/flower-shelf`          | Shelf for a Tall Flower                |
+| `/digital-mannerism`     | Digital Mannerism                      |
+| `/trans-video`           | Trans Projections                      |
+| `/bench-aalto`           | Bench for Aalto                        |
+| `/gordian-tale`          | Gordian Tale                           |
+| `/elbturm`               | Elbturm, in its own design             |
+| 404                      | Simple page linking home               |
 
 Project addresses keep their current names, so existing links such as `/bench-aalto.html` continue to work as long as the repo keeps its name.
 
@@ -86,14 +87,14 @@ Project addresses keep their current names, so existing links such as `/bench-aa
 
 ### 5.3 Project pages
 
-- Title, subtitle, text, then media in a single column. Trans Projections stays fullscreen, now with its navigation visible.
+- Title, subtitle, text, then media in a single column. A project can instead show its images in a grid of three columns with captions and credits, followed by longer texts. Trans Projections stays fullscreen, now with its navigation visible.
 - All pages use one template. Each has its own page title, description and preview image for sharing.
 - The browser's back button returns to the globe without the forced reload used today.
 
 ### 5.4 Elbturm
 
 - Same layout, text, images, popups and ticker, but black with white text instead of red.
-- The video title screen is removed; the page opens directly on the text.
+- It opens with the video title screen ("The tower is still not finished."). A click, a tap or any key fades it out.
 - A small link leads back to the portfolio.
 - Credits stay as they are: Lida Freudenreich and Kaspar Zilian, with the chairs and thanks.
 - One popup component per device type. Highlighted words work by keyboard, and popups close with Escape.
@@ -101,7 +102,7 @@ Project addresses keep their current names, so existing links such as `/bench-aa
 
 ### 5.5 Later: video title screen for the whole website
 
-Not part of this rebuild. A fullscreen video may later open the whole website, before the globe. It can then be added to the homepage as one component, without changes to the other pages. The Elbturm title video and its code stay in the old folder as a reference.
+Not part of this rebuild. A fullscreen video may later open the whole website, before the globe. It can then be added to the homepage as one component, without changes to the other pages. Elbturm already has one, in `components/elbturm/VideoIntro.tsx`, which can serve as the basis.
 
 ### 5.6 Media
 
@@ -112,6 +113,7 @@ Originals stay outside the repo. A script creates the web versions.
 | Photos                | up to 14 MB                   | under 500 KB each, in two sizes |
 | Globe tiles           | full-size images, up to 11 MB | under 30 KB each                |
 | Trans video           | 49 MB GIF                     | MP4, under 5 MB                 |
+| Elbturm title video   | 15 MB                         | MP4, under 4 MB                 |
 | Digital Mannerism PDF | 303 MB                        | web version, under 30 MB        |
 
 If the PDF cannot reach 30 MB at readable quality, I will show you the trade-off before choosing.
@@ -198,7 +200,7 @@ The old commit history stays. The Elbturm history remains in the ETH GitLab; onl
 | 4. Check     | Phones, browsers, links, speed                   |
 | 5. Publish   | Branch, your review, go live                     |
 
-**Done when** all pages in section 4 work without a broken link or missing file, the targets in 5.6 and 5.7 are met, Elbturm matches the current version side by side apart from the title screen and the background colour, and a push to `main` publishes the site.
+**Done when** all pages in section 4 work without a broken link or missing file, the targets in 5.6 and 5.7 are met, Elbturm matches the current version side by side apart from the background colour, and a push to `main` publishes the site.
 
 ## 9. Open questions
 

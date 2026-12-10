@@ -76,6 +76,10 @@
     }
   },
   "elbturm": {
+    "intro-poster": {
+      "width": 600,
+      "height": 350
+    },
     "tower": {
       "width": 1333,
       "height": 2000
@@ -111,6 +115,64 @@
     "cover-spread": {
       "width": 1600,
       "height": 1131
+    }
+  },
+  "sloppy-studio": {
+    "danny-torrance-1": {
+      "width": 1600,
+      "height": 2264
+    },
+    "danny-torrance-2": {
+      "width": 1600,
+      "height": 2264
+    },
+    "danny-torrance-3": {
+      "width": 1600,
+      "height": 2264
+    },
+    "exhibition-mockup-suite": {
+      "width": 1600,
+      "height": 1131
+    },
+    "exhibition-opening": {
+      "width": 1600,
+      "height": 1131
+    },
+    "exhibition-text-prompts": {
+      "width": 1600,
+      "height": 1131
+    },
+    "kevin-mccallister-1": {
+      "width": 1600,
+      "height": 2264
+    },
+    "kevin-mccallister-2": {
+      "width": 1600,
+      "height": 2264
+    },
+    "kevin-mccallister-3": {
+      "width": 1600,
+      "height": 2264
+    },
+    "plan-and-section": {
+      "width": 1600,
+      "height": 2264
+    },
+    "poster": {
+      "width": 1600,
+      "height": 2264
+    },
+    "raoul-duke-1": {
+      "width": 1600,
+      "height": 2264
+    },
+    "raoul-duke-2": {
+      "width": 1600,
+      "height": 2264
+    },
+    "raoul-duke-3": {
+      "width": 1600,
+      "height": 2264
     }
   },
   "trans-video": {

@@ -17,7 +17,7 @@ const MANIFEST = "src/content/media.json";
 const IMAGE = /\.(jpe?g|png|webp|avif|tiff?)$/i;
 
 const VARIANTS = [
-  { suffix: "thumb", resize: { height: 240 }, quality: 72 },
+  { suffix: "thumb", resize: { height: 320 }, quality: 72 },
   { suffix: "800", resize: { width: 800 }, quality: 78 },
   { suffix: "1600", resize: { width: 1600 }, quality: 72 },
 ];

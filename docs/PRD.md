@@ -1,13 +1,13 @@
 # PRD: kaspar zilian portfolio, rebuild
 
-Status: approved and built · 10 December 2026 · Waiting for review on the branch `rebuild` before it replaces the live site.
+Status: built · 10 December 2026 · On the branch `rebuild`. Publishing comes later and replaces the live site.
 
 ## 1. Summary
 
 Rebuild the portfolio as one clean codebase that deploys to GitHub Pages from `kzilian/public`.
 
 - The portfolio keeps its black, plain-Arial look and the globe of projects. The globe becomes the centrepiece: it turns by itself and works on phones.
-- Elbturm, the diploma project, moves in as a subpage at `/elbturm`. It keeps its own red design, popups and news ticker, but opens directly on the page, without the video title screen.
+- Elbturm, the diploma project, moves in as a subpage at `/elbturm`. It keeps its own typography, popups and news ticker, but opens directly on the page, without the video title screen. Its background is now black instead of red.
 - Both share one structure, modelled on the Elbturm code: content in data files, small components, separate styles.
 
 ## 2. Where things stand
@@ -42,7 +42,7 @@ To fix while moving it:
 1. Adding a project means adding one content entry and one image folder, with no layout code.
 2. Every link, image and video works.
 3. The site is fast on a phone.
-4. Elbturm looks and behaves as it does now, minus the title screen, without its styles affecting the portfolio or the reverse.
+4. Elbturm looks and behaves as it does now, minus the title screen and the red background, without its styles affecting the portfolio or the reverse.
 5. A push to `main` publishes the site.
 
 **Not included:** a CMS, a contact form, analytics, a German version, a redesign of Elbturm, or a video title screen (see 5.5).
@@ -92,7 +92,7 @@ Project addresses keep their current names, so existing links such as `/bench-aa
 
 ### 5.4 Elbturm
 
-- Same red design, text, images, popups and ticker.
+- Same layout, text, images, popups and ticker, but black with white text instead of red.
 - The video title screen is removed; the page opens directly on the text.
 - A small link leads back to the portfolio.
 - Credits stay as they are: Lida Freudenreich and Kaspar Zilian, with the chairs and thanks.
@@ -198,7 +198,7 @@ The old commit history stays. The Elbturm history remains in the ETH GitLab; onl
 | 4. Check     | Phones, browsers, links, speed                   |
 | 5. Publish   | Branch, your review, go live                     |
 
-**Done when** all pages in section 4 work without a broken link or missing file, the targets in 5.6 and 5.7 are met, Elbturm matches the current version side by side apart from the title screen, and a push to `main` publishes the site.
+**Done when** all pages in section 4 work without a broken link or missing file, the targets in 5.6 and 5.7 are met, Elbturm matches the current version side by side apart from the title screen and the background colour, and a push to `main` publishes the site.
 
 ## 9. Open questions
 

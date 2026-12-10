@@ -23,7 +23,7 @@
 .inline {
   --window-background: black;
   --window-color: white;
-  --close-background: var(--red);
+  --window-border: white;
 
   position: absolute;
   z-index: 10;
@@ -33,7 +33,7 @@
 .header {
   --window-background: white;
   --window-color: black;
-  --close-background: black;
+  --window-border: black;
 
   position: fixed;
   top: 20%;
@@ -50,7 +50,7 @@
 
 .close,
 .tab {
-  border: 1px solid black;
+  border: 1px solid var(--window-border);
   color: white;
 }
 
@@ -58,7 +58,7 @@
   flex: none;
   width: 36px;
   border-right: 0;
-  background: var(--close-background);
+  background: black;
   font-size: 24px;
   line-height: 1;
 }
@@ -67,14 +67,14 @@
   min-width: 0;
   padding: 0 12px;
   overflow: hidden;
-  background: var(--red);
+  background: black;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .tab[aria-pressed="true"] {
-  background: var(--window-background);
-  color: var(--window-color);
+  background: white;
+  color: black;
 }
 
 .content {
@@ -82,7 +82,7 @@
   min-height: 0;
   margin-top: -1px;
   overflow-y: auto;
-  border: 1px solid black;
+  border: 1px solid var(--window-border);
   background: var(--window-background);
   color: var(--window-color);
   scrollbar-width: none;
@@ -145,6 +145,7 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  border-top: 1px solid white;
   border-radius: 30px 30px 0 0;
   background: black;
   color: white;

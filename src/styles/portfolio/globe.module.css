@@ -1,6 +1,7 @@
 .area {
   --radius: min(30vmin, 340px);
-  --tile: clamp(52px, 11vmin, 120px);
+  --tile: clamp(68px, 15vmin, 165px);
+  --star: calc(var(--tile) * 0.45);
 
   position: relative;
   display: grid;
@@ -45,8 +46,8 @@
 }
 
 .star {
-  width: calc(var(--tile) * 0.6);
-  height: calc(var(--tile) * 0.6);
+  width: var(--star);
+  height: var(--star);
 }
 
 .caption {
@@ -61,7 +62,7 @@
 @media (max-width: 800px) {
   .area {
     --radius: 34vmin;
-    --tile: 15vmin;
+    --tile: 20vmin;
 
     height: min(110vw, 62dvh);
   }

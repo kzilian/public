@@ -1,5 +1,4 @@
 :root {
-  --red: #ff0000;
   --header-height: 46px;
   --ticker-height: 40px;
 }
@@ -12,7 +11,7 @@
 
 html {
   overflow-x: clip;
-  background: var(--red);
+  background: black;
   color: white;
   scrollbar-width: none;
 }
@@ -54,6 +53,6 @@ button {
 }
 
 :focus-visible {
-  outline: 2px solid black;
+  outline: 2px solid white;
   outline-offset: 2px;
 }

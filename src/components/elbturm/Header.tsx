@@ -71,7 +71,9 @@ export default function Header() {
     <header className={styles.header}>
       <h1>Elbturm</h1>
       <nav className={styles.nav} aria-label="Main">
-        <Link href="/">home</Link>
+        <Link href="/" prefetch={false}>
+          home
+        </Link>
         {items.map((item) => (
           <button key={item.id} type="button" onClick={() => openPopup({ ...item, variant: "header" })}>
             {item.title}

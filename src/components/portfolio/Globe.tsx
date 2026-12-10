@@ -70,6 +70,7 @@ export default function Globe({ projects, focused, onHover }: Props) {
               <Link
                 key={index}
                 href={`/${project.slug}`}
+                prefetch={false}
                 tabIndex={-1}
                 className={styles.tile}
                 style={style}

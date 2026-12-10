@@ -18,6 +18,7 @@ export default function Figure({ file, alt, boost, eager = false }: Props) {
       width={2000}
       height={1205}
       loading={eager ? "eager" : "lazy"}
+      fetchPriority={eager ? "high" : "auto"}
       style={boost ? { filter: `contrast(${boost}) brightness(${boost})` } : undefined}
     />
   );

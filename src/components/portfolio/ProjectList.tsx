@@ -21,7 +21,10 @@ export default function ProjectList({ projects, highlighted, onHover }: Props) {
           onFocus={() => onHover(slug)}
           onBlur={() => onHover(null)}
         >
-          <Link href={`/${slug}`}>&gt; {name}</Link>
+          {/* Without prefetch={false}, the homepage would also load the images of every project page. */}
+          <Link href={`/${slug}`} prefetch={false}>
+            &gt; {name}
+          </Link>
           <p>
             {summary.map((line) => (
               <span key={line}>{line}</span>
